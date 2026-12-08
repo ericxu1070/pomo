@@ -1,7 +1,8 @@
-pkgname=pomo
+pkgname=omarchy-pomo
 pkgver=0.1.0
 pkgrel=1
 pkgdesc='Keyboard-driven Pomodoro timer for Omarchy'
+conflicts=('pomo')
 arch=('x86_64' 'aarch64')
 license=('MIT')
 depends=('qt6-base' 'qt6-declarative' 'qt6-wayland' 'libnotify' 'pipewire-audio' 'sound-theme-freedesktop')
