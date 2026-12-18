@@ -98,7 +98,7 @@ BarWidget {
     tooltipText: root.tooltip
 
     onPressed: function(b) {
-      if (b === Qt.LeftButton && root.bar) root.bar.run("hyprctl dispatch focuswindow class:pomo")
+      if (b === Qt.LeftButton && root.bar) root.bar.run("hyprctl dispatch 'hl.dsp.focus({window=\"class:pomo\"})'")
     }
 
     Row {
